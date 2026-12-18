@@ -12,7 +12,7 @@ The shared interface opens in **Answer & interpretation** mode. OpenCode Go rece
 
 Choose a sample question to inspect the cited source text. The demonstration searches the 75 Extended provisions. The main experiments in Chapter 5 used the local application with synthesis off.
 
-Read the [PDF report](report/semester-project-report.pdf), [editable report](report/semester-project-report.docx) or [English Markdown](report/semester-project-report-en.md). The implementation evaluated on 15 December 2026 is `2976d92`.
+Read the [English Markdown](report/semester-project-report-en.md). The implementation evaluated on 15 December 2026 is `2976d92`.
 
 The retrieval modules and public indexes retain the evaluated baseline. Appendix D describes the optional generation step. The historical exploratory dataset here contains its 26 English cases. The public demo runs on 75 provisions in Extended. The [ten-case recheck](report/evidence/core-2976d92.jsonl) includes answers and source links. The [English evaluation CSV](report/evidence/english-evaluation-2976d92.csv) contains 350 measurements of 200 questions on the separate Full index. The revised system retrieved every target in the first five results for 128/130 development and 39/45 held-out questions with targets. These counts measure retrieval coverage. Sections 5.5 and 5.6 discuss answer omissions and off-topic responses.
 
